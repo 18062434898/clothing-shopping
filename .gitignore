@@ -1,0 +1,16 @@
+# Python 本地缓存与虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# P4 项目运行时生成的数据
+/chroma_db/
+/chat_history/
+/md5.text
+
+# 本地凭证
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
